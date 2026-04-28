@@ -1,0 +1,7 @@
+# Raw session transcripts (if ever copied in) — keep out of git
+sessions/*.jsonl
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*~
